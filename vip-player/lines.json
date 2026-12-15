@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-15T19:14:55.579Z",
+  "updatedAt": "2026-12-15T19:20:30.374Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
   "totalCollected": 277,
   "lines": [
+    {
+      "id": "eu",
+      "name": "臻享解析",
+      "api": "https://aibox.eu.org/?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1136秒",
+      "hits": 2
+    },
     {
       "id": "txnp",
       "name": "TXNP解析",
@@ -15,12 +24,12 @@
       "hits": 2
     },
     {
-      "id": "yparse",
-      "name": "jx解析",
-      "api": "https://jx.yparse.com/index.php?url=",
+      "id": "pouyun",
+      "name": "pouyun解析",
+      "api": "https://www.pouyun.com/?url=",
       "status": "ok",
       "label": "可用",
-      "detail": "识别成功 1920x1080 · 2475秒",
+      "detail": "识别成功 1920x1080 · 1136秒",
       "hits": 1
     },
     {
@@ -69,9 +78,18 @@
       "hits": 2
     },
     {
-      "id": "pouyun",
-      "name": "pouyun解析",
-      "api": "https://www.pouyun.com/?url=",
+      "id": "yparse",
+      "name": "jx解析",
+      "api": "https://jx.yparse.com/index.php?url=",
+      "status": "partial",
+      "label": "疑似可用",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认",
+      "hits": 1
+    },
+    {
+      "id": "m3u8",
+      "name": "jx解析",
+      "api": "https://jx.m3u8.tv/jiexi/?url=",
       "status": "partial",
       "label": "疑似可用",
       "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认",
@@ -83,8 +101,8 @@
       "id": "eu",
       "name": "臻享解析",
       "api": "https://aibox.eu.org/?url=",
-      "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1136秒"
     },
     {
       "id": "lxyy",
@@ -98,7 +116,7 @@
       "name": "七哥解析",
       "api": "https://jx.202617.xyz/tv.php?url=",
       "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "detail": "jx.202617.xyz Performing security verification This website "
     },
     {
       "id": "txnp",
@@ -168,7 +186,7 @@
       "name": "jx解析",
       "api": "https://jx.618g.com/?url=",
       "status": "fail",
-      "detail": "Navigation timeout of 12000 ms exceeded"
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "071811",
@@ -210,7 +228,7 @@
       "name": "y解析",
       "api": "http://y.mt2t.com/lines?url=",
       "status": "fail",
-      "detail": "net::ERR_BLOCKED_BY_CLIENT at http://y.mt2t.com/lines?url=https%3A%2F%2Fv.qq.com"
+      "detail": "net::ERR_NAME_NOT_RESOLVED at http://y.mt2t.com/lines?url=https%3A%2F%2Fv.qq.com"
     },
     {
       "id": "598110",
@@ -251,8 +269,8 @@
       "id": "yparse",
       "name": "jx解析",
       "api": "https://jx.yparse.com/index.php?url=",
-      "status": "ok",
-      "detail": "识别成功 1920x1080 · 2475秒"
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认"
     },
     {
       "id": "qqwtt",
@@ -265,15 +283,15 @@
       "id": "pouyun",
       "name": "pouyun解析",
       "api": "https://www.pouyun.com/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1136秒"
     },
     {
       "id": "m3u8",
       "name": "jx解析",
       "api": "https://jx.m3u8.tv/jiexi/?url=",
-      "status": "fail",
-      "detail": "net::ERR_CONNECTION_REFUSED at https://jx.m3u8.tv/jiexi/?url=https%3A%2F%2Fv.qq."
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认"
     },
     {
       "id": "m1907",
