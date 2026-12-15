@@ -1,0 +1,12 @@
+{
+  "name": "vip-parser",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "publish:cloud": "node publish-cloud.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^25.16.0"
+  }
+}
