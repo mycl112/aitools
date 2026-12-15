@@ -1,0 +1,293 @@
+{
+  "updatedAt": "2026-12-15T19:14:55.579Z",
+  "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
+  "runner": "github-actions",
+  "sources": 5,
+  "totalCollected": 277,
+  "lines": [
+    {
+      "id": "txnp",
+      "name": "TXNP解析",
+      "api": "https://bfq.txnp.cn/player?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1119秒",
+      "hits": 2
+    },
+    {
+      "id": "yparse",
+      "name": "jx解析",
+      "api": "https://jx.yparse.com/index.php?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 2475秒",
+      "hits": 1
+    },
+    {
+      "id": "789jiexi",
+      "name": "789解析",
+      "api": "https://jiexi.789jiexi.com/?url=",
+      "status": "partial",
+      "label": "疑似可用",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认",
+      "hits": 2
+    },
+    {
+      "id": "jx",
+      "name": "冰豆解析",
+      "api": "https://bd.jx.cn/?url=",
+      "status": "partial",
+      "label": "疑似可用",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认",
+      "hits": 2
+    },
+    {
+      "id": "8090g",
+      "name": "8090g解析",
+      "api": "https://www.8090g.cn/?url=",
+      "status": "partial",
+      "label": "疑似可用",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认",
+      "hits": 2
+    },
+    {
+      "id": "playm3u8",
+      "name": "playm3u8解析",
+      "api": "https://www.playm3u8.cn/jiexi.php?url=",
+      "status": "partial",
+      "label": "疑似可用",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认",
+      "hits": 2
+    },
+    {
+      "id": "8090g",
+      "name": "8090g解析",
+      "api": "https://www.8090g.cn/jiexi/?url=",
+      "status": "partial",
+      "label": "疑似可用",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认",
+      "hits": 2
+    },
+    {
+      "id": "pouyun",
+      "name": "pouyun解析",
+      "api": "https://www.pouyun.com/?url=",
+      "status": "partial",
+      "label": "疑似可用",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认",
+      "hits": 1
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "eu",
+      "name": "臻享解析",
+      "api": "https://aibox.eu.org/?url=",
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
+    },
+    {
+      "id": "lxyy",
+      "name": "LX解析",
+      "api": "https://jx.lxyy.club/index.php?url=",
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
+    },
+    {
+      "id": "202617",
+      "name": "七哥解析",
+      "api": "https://jx.202617.xyz/tv.php?url=",
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
+    },
+    {
+      "id": "txnp",
+      "name": "TXNP解析",
+      "api": "https://bfq.txnp.cn/player?url=",
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1119秒"
+    },
+    {
+      "id": "789jiexi",
+      "name": "789解析",
+      "api": "https://jiexi.789jiexi.com/?url=",
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认"
+    },
+    {
+      "id": "jx",
+      "name": "冰豆解析",
+      "api": "https://bd.jx.cn/?url=",
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认"
+    },
+    {
+      "id": "maccms",
+      "name": "麒麟解析",
+      "api": "https://free.maccms.xyz/?url=",
+      "status": "fail",
+      "detail": "系统错误: 无法解析视频，请尝试换一个播放源解析！"
+    },
+    {
+      "id": "8090g",
+      "name": "8090g解析",
+      "api": "https://www.8090g.cn/?url=",
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认"
+    },
+    {
+      "id": "bljiex",
+      "name": "vip解析",
+      "api": "https://vip.bljiex.com/?v=",
+      "status": "fail",
+      "detail": "net::ERR_CERT_AUTHORITY_INVALID at https://vip.bljiex.com/?v=https%3A%2F%2Fv.qq."
+    },
+    {
+      "id": "playm3u8",
+      "name": "playm3u8解析",
+      "api": "https://www.playm3u8.cn/jiexi.php?url=",
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认"
+    },
+    {
+      "id": "8090g",
+      "name": "8090g解析",
+      "api": "https://www.8090g.cn/jiexi/?url=",
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认"
+    },
+    {
+      "id": "mpos",
+      "name": "vip解析",
+      "api": "https://vip.mpos.ren/v/?url=",
+      "status": "fail",
+      "detail": "net::ERR_NAME_NOT_RESOLVED at https://vip.mpos.ren/v/?url=https%3A%2F%2Fv.qq.com"
+    },
+    {
+      "id": "618g",
+      "name": "jx解析",
+      "api": "https://jx.618g.com/?url=",
+      "status": "fail",
+      "detail": "Navigation timeout of 12000 ms exceeded"
+    },
+    {
+      "id": "071811",
+      "name": "jiexi解析",
+      "api": "https://jiexi.071811.cc/jx.php?url=",
+      "status": "fail",
+      "detail": "Navigation timeout of 12000 ms exceeded"
+    },
+    {
+      "id": "administratorw",
+      "name": "administratorw解析",
+      "api": "https://www.administratorw.com/video.php?url=",
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
+    },
+    {
+      "id": "wandhi",
+      "name": "vip解析",
+      "api": "http://vip.wandhi.com/?v=",
+      "status": "fail",
+      "detail": "net::ERR_NAME_NOT_RESOLVED at http://vip.wandhi.com/?v=https%3A%2F%2Fv.qq.com%2F"
+    },
+    {
+      "id": "nepian",
+      "name": "api解析",
+      "api": "http://api.nepian.com/ckparse/?url=",
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
+    },
+    {
+      "id": "wlzhan",
+      "name": "api解析",
+      "api": "http://api.wlzhan.com/sudu/?url=",
+      "status": "fail",
+      "detail": "net::ERR_BLOCKED_BY_CLIENT at http://api.wlzhan.com/sudu/?url=https%3A%2F%2Fv.qq"
+    },
+    {
+      "id": "mt2t",
+      "name": "y解析",
+      "api": "http://y.mt2t.com/lines?url=",
+      "status": "fail",
+      "detail": "net::ERR_BLOCKED_BY_CLIENT at http://y.mt2t.com/lines?url=https%3A%2F%2Fv.qq.com"
+    },
+    {
+      "id": "598110",
+      "name": "jx解析",
+      "api": "http://jx.598110.com/index.php?url=",
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
+    },
+    {
+      "id": "598110",
+      "name": "jx解析",
+      "api": "http://jx.598110.com/?url=",
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
+    },
+    {
+      "id": "17kyun",
+      "name": "17kyun解析",
+      "api": "http://17kyun.com/api.php?url=",
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
+    },
+    {
+      "id": "okjx",
+      "name": "okjx解析",
+      "api": "http://okjx.cc/?url=",
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
+    },
+    {
+      "id": "drgxj",
+      "name": "jx解析",
+      "api": "http://jx.drgxj.com/?url=",
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
+    },
+    {
+      "id": "yparse",
+      "name": "jx解析",
+      "api": "https://jx.yparse.com/index.php?url=",
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 2475秒"
+    },
+    {
+      "id": "qqwtt",
+      "name": "jx解析",
+      "api": "https://jx.qqwtt.com/?url=",
+      "status": "fail",
+      "detail": "net::ERR_NAME_NOT_RESOLVED at https://jx.qqwtt.com/?url=https%3A%2F%2Fv.qq.com%2"
+    },
+    {
+      "id": "pouyun",
+      "name": "pouyun解析",
+      "api": "https://www.pouyun.com/?url=",
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认播放，请在播放器内确认"
+    },
+    {
+      "id": "m3u8",
+      "name": "jx解析",
+      "api": "https://jx.m3u8.tv/jiexi/?url=",
+      "status": "fail",
+      "detail": "net::ERR_CONNECTION_REFUSED at https://jx.m3u8.tv/jiexi/?url=https%3A%2F%2Fv.qq."
+    },
+    {
+      "id": "m1907",
+      "name": "z1解析",
+      "api": "https://z1.m1907.top/?jx=",
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
+    },
+    {
+      "id": "8090",
+      "name": "8090解析",
+      "api": "https://www.8090.la/8090/?url=",
+      "status": "fail",
+      "detail": "net::ERR_NAME_NOT_RESOLVED at https://www.8090.la/8090/?url=https%3A%2F%2Fv.qq.c"
+    }
+  ]
+}
