@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:20:30.374Z",
+  "updatedAt": "2026-12-15T19:48:11.193Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
@@ -256,7 +256,7 @@
       "name": "okjx解析",
       "api": "http://okjx.cc/?url=",
       "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "detail": "net::ERR_BLOCKED_BY_CLIENT at http://okjx.cc/?url=https%3A%2F%2Fv.qq.com%2Fx%2Fc"
     },
     {
       "id": "drgxj",
