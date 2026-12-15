@@ -1,0 +1,39 @@
+name: 更新解析线路（自动检测）
+on:
+  schedule:
+    # UTC 时间，每 6 小时跑一次（北京时间为 02/08/14/20 点）
+    - cron: '0 2,8,14,20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-lines:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      # ubuntu-latest 预装 google-chrome，detector.js 会自动找到 /usr/bin/google-chrome
+      - name: 安装依赖
+        run: npm install --prefix vip-player --no-audit --no-fund
+      - name: 采集并检测线路
+        working-directory: vip-player
+        env:
+          LINES_OUT: lines.json
+          CANDIDATES: '30'
+          TEST_VIDEO: 'https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html'
+        run: node publish-cloud.js
+      - name: 提交更新
+        run: |
+          git config user.name "dsh-bot"
+          git config user.email "dsh-bot@users.noreply.github.com"
+          git add vip-player/lines.json
+          if git diff --cached --quiet; then
+            echo "线路无变化，跳过提交"
+          else
+            git commit -m "chore(vip-player): 自动更新解析线路 $(date -u +%Y-%m-%dT%H:%M)"
+            git push
+          fi
