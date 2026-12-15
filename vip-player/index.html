@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0f1220">
+<title>解析放映厅 · 在线版</title>
+<style>
+  :root{
+    --bg:#0f1220; --card:#191d31; --card2:#232842; --line:#313858;
+    --ink:#eef1ff; --muted:#9aa3c7; --accent:#6c8cff; --ok:#2ecc8f;
+    --warn:#f5b840; --bad:#ff6b7a; --shadow:0 8px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 600px at 20% -10%,#232a4d 0%,transparent 60%),var(--bg);
+    color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    min-height:100vh;padding:env(safe-area-inset-top) 14px calc(40px + env(safe-area-inset-bottom))}
+  .wrap{max-width:900px;margin:0 auto}
+  header{display:flex;align-items:center;gap:12px;padding:22px 2px 16px}
+  .logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#6c8cff,#9d6cff);
+    display:grid;place-items:center;font-size:22px;box-shadow:var(--shadow)}
+  h1{font-size:20px;margin:0;letter-spacing:.5px}
+  .sub{color:var(--muted);font-size:12px;margin-top:2px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:var(--shadow)}
+  label{display:block;font-size:12px;color:var(--muted);margin:0 0 6px 2px}
+  input[type=text]{width:100%;padding:13px 14px;border-radius:11px;border:1px solid var(--line);
+    background:var(--card2);color:var(--ink);font-size:14px;outline:none}
+  input[type=text]:focus{border-color:var(--accent)}
+  .btns{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+  button{border:0;border-radius:11px;padding:11px 15px;font-size:13px;font-weight:600;cursor:pointer;
+    color:#fff;background:var(--card2);transition:.15s;flex:1 1 auto;min-width:110px}
+  button:hover{transform:translateY(-1px);opacity:.92}
+  .primary{background:linear-gradient(135deg,#6c8cff,#8a6cff)}
+  .ghost{background:transparent;border:1px solid var(--line);color:var(--muted)}
+  .status{font-size:12px;color:var(--muted);margin-top:10px;min-height:18px}
+  .section-title{display:flex;align-items:center;justify-content:space-between;margin:18px 2px 10px;font-size:14px;font-weight:700}
+  .badge{font-size:11px;font-weight:600;padding:3px 9px;border-radius:20px;background:var(--card2);color:var(--muted)}
+  .lines{display:grid;gap:9px}
+  .line{display:flex;align-items:center;gap:11px;background:var(--card);border:1px solid var(--line);
+    border-radius:13px;padding:12px 13px;cursor:pointer;transition:.15s}
+  .line:hover{border-color:var(--accent);transform:translateY(-1px)}
+  .line.active{border-color:var(--accent);background:linear-gradient(135deg,rgba(108,140,255,.14),var(--card))}
+  .dot{width:9px;height:9px;border-radius:50%;flex:none;background:var(--accent)}
+  .lname{font-weight:600;font-size:14px}
+  .ldetail{font-size:11px;color:var(--muted);margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:62vw}
+  .play{margin-left:auto;font-size:12px;color:var(--accent);flex:none}
+  .player{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--muted);padding:20px}
+  .ph .big{font-size:38px;margin-bottom:8px}
+  .toolrow{display:flex;gap:9px;margin-top:10px}
+  .toolrow button{flex:1}
+  .note{font-size:11px;color:var(--muted);line-height:1.7;margin-top:14px}
+  .note b{color:var(--ink)}
+  @media(max-width:520px){h1{font-size:18px}header{padding:16px 2px 12px}.card{padding:14px}button{min-width:0;font-size:12px;padding:10px 8px}.ldetail{max-width:50vw}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">▶</div>
+    <div><h1>解析放映厅 · 在线版</h1><div class="sub">自动采集线路 · 电脑/手机通用</div></div>
+  </header>
+
+  <div class="card">
+    <label for="url">视频页面链接（爱奇艺 / 腾讯 / 优酷 / 芒果等）</label>
+    <input id="url" type="text" placeholder="粘贴完整视频链接，例如 https://v.qq.com/x/cover/...html">
+    <div class="btns">
+      <button class="primary" id="btnGo">粘贴链接后点这里试播</button>
+    </div>
+    <div class="status" id="status">在线版在浏览器里直接试播（不含服务端自动检测）；点下方任意线路即可切换，遇到不能播的换下一条。</div>
+  </div>
+
+  <div class="section-title"><span>播放线路</span><span id="count" class="badge"></span></div>
+  <div class="lines" id="lines"></div>
+
+  <div class="section-title" style="margin-top:18px"><span>播放器</span><span id="nowPlaying" class="sub" style="font-weight:400"></span></div>
+  <div class="card" style="padding:8px">
+    <div class="player" id="playerWrap">
+      <div class="ph" id="placeholder"><div><div class="big">🎬</div>粘贴链接 → 点线路即可在此播放</div></div>
+    </div>
+    <div class="toolrow"><button class="ghost" id="btnRefresh">刷新播放</button><button class="ghost" id="btnFull">全屏播放</button></div>
+  </div>
+
+  <div class="note">
+    <b>在线版说明：</b>免费静态托管无法运行服务端浏览器检测，因此这里改为"点线路直接试播"。<br>
+    需要自动标出当前哪条能播，请用本地版（含自动检测）：见项目的 README。<br>
+    本页不存储或上传视频，只把链接转发给第三方线路在 iframe 中打开。线路随时失效，遇到不能播请换下一条并支持正版。
+  </div>
+</div>
+
+<script>
+// 内置线路（静态版没有后端实时采集；需要更新时从源站重新生成此列表）
+const LINES = [
+  {id:'txnp',name:'TXNP解析（推荐）',api:'https://bfq.txnp.cn/player?url='},
+  {id:'lx',name:'LX解析',api:'https://jx.lxyy.club/index.php?url='},
+  {id:'aibox',name:'臻享解析',api:'https://aibox.eu.org/?url='},
+  {id:'789',name:'789解析',api:'https://jiexi.789jiexi.com/?url='},
+  {id:'qige',name:'七哥解析',api:'https://jx.202617.xyz/tv.php?url='},
+  {id:'bingdou',name:'冰豆解析',api:'https://bd.jx.cn/?url='},
+  {id:'qilin',name:'麒麟解析',api:'https://free.maccms.xyz/?url='}
+];
+const $=id=>document.getElementById(id);
+let CURRENT=null;
+$('count').textContent=LINES.length+' 条线路';
+function renderLines(){
+  const box=$('lines');box.innerHTML='';
+  LINES.forEach(l=>{
+    const el=document.createElement('div');
+    el.className='line'+(CURRENT===l.id?' active':'');
+    el.innerHTML=`<span class="dot"></span><div style="min-width:0"><div class="lname">${l.name}</div><div class="ldetail">${l.api.replace(/^https?:\/\//,'').split('/')[0]}</div></div><span class="play">▶</span>`;
+    el.onclick=()=>play(l);box.appendChild(el);
+  });
+}
+function play(line){
+  const url=$('url').value.trim();
+  if(!/^https?:\/\//i.test(url)){$('status').textContent='请先粘贴有效的视频链接';$('url').focus();return;}
+  CURRENT=line.id;renderLines();
+  const src=line.api+encodeURIComponent(url)+'&autoplay=1';
+  $('nowPlaying').textContent='正在打开：'+line.name;
+  $('status').textContent='已打开「'+line.name+'」，若黑屏/不能播请换下一条线路';
+  $('playerWrap').innerHTML=`<iframe src="${src}" allowfullscreen allow="autoplay; fullscreen; encrypted-media" referrerpolicy="no-referrer"></iframe>`;
+  localStorage.setItem('vipUrl',url);
+}
+$('btnGo').onclick=()=>play(LINES[0]);
+$('btnRefresh').onclick=()=>{if(CURRENT)play(LINES.find(l=>l.id===CURRENT));else $('status').textContent='请先选一条线路';};
+$('btnFull').onclick=()=>{const el=$('playerWrap');if(el.requestFullscreen)el.requestFullscreen();};
+(function(){const last=localStorage.getItem('vipUrl');if(last)$('url').value=last;renderLines();})();
+</script>
+</body>
+</html>
