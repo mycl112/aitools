@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:14:37.023Z",
+  "updatedAt": "2026-12-16T09:15:30.523Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
@@ -21,60 +21,6 @@
       "status": "ok",
       "label": "可用",
       "detail": "识别成功 1920x1080 · 1119秒",
-      "hits": 2
-    },
-    {
-      "id": "pouyun",
-      "name": "pouyun解析",
-      "api": "https://www.pouyun.com/?url=",
-      "status": "ok",
-      "label": "可用",
-      "detail": "识别成功 1920x1080 · 1136秒",
-      "hits": 1
-    },
-    {
-      "id": "789jiexi",
-      "name": "789解析",
-      "api": "https://jiexi.789jiexi.com/?url=",
-      "status": "partial",
-      "label": "疑似可用",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
-      "hits": 2
-    },
-    {
-      "id": "jx",
-      "name": "冰豆解析",
-      "api": "https://bd.jx.cn/?url=",
-      "status": "partial",
-      "label": "疑似可用",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
-      "hits": 2
-    },
-    {
-      "id": "8090g",
-      "name": "8090g解析",
-      "api": "https://www.8090g.cn/?url=",
-      "status": "partial",
-      "label": "疑似可用",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
-      "hits": 2
-    },
-    {
-      "id": "playm3u8",
-      "name": "playm3u8解析",
-      "api": "https://www.playm3u8.cn/jiexi.php?url=",
-      "status": "partial",
-      "label": "疑似可用",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
-      "hits": 2
-    },
-    {
-      "id": "8090g",
-      "name": "8090g解析",
-      "api": "https://www.8090g.cn/jiexi/?url=",
-      "status": "partial",
-      "label": "疑似可用",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
       "hits": 2
     },
     {
@@ -120,15 +66,15 @@
       "id": "789jiexi",
       "name": "789解析",
       "api": "https://jiexi.789jiexi.com/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "jx",
       "name": "冰豆解析",
       "api": "https://bd.jx.cn/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "maccms",
@@ -141,8 +87,8 @@
       "id": "8090g",
       "name": "8090g解析",
       "api": "https://www.8090g.cn/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "bljiex",
@@ -155,15 +101,15 @@
       "id": "playm3u8",
       "name": "playm3u8解析",
       "api": "https://www.playm3u8.cn/jiexi.php?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "8090g",
       "name": "8090g解析",
       "api": "https://www.8090g.cn/jiexi/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "mpos",
@@ -274,8 +220,8 @@
       "id": "pouyun",
       "name": "pouyun解析",
       "api": "https://www.pouyun.com/?url=",
-      "status": "ok",
-      "detail": "识别成功 1920x1080 · 1136秒"
+      "status": "fail",
+      "detail": "Navigation timeout of 12000 ms exceeded"
     },
     {
       "id": "m3u8",
