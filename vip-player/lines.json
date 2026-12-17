@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:59:46.520Z",
+  "updatedAt": "2026-12-17T23:34:14.171Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
@@ -275,7 +275,7 @@
       "name": "pouyun解析",
       "api": "https://www.pouyun.com/?url=",
       "status": "fail",
-      "detail": "Navigation timeout of 12000 ms exceeded"
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "m3u8",
