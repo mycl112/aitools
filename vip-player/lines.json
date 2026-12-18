@@ -1,19 +1,10 @@
 {
-  "updatedAt": "2026-12-18T08:03:51.190Z",
+  "updatedAt": "2026-12-18T15:00:27.306Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
   "totalCollected": 277,
   "lines": [
-    {
-      "id": "eu",
-      "name": "臻享解析",
-      "api": "https://aibox.eu.org/?url=",
-      "status": "ok",
-      "label": "可用",
-      "detail": "识别成功 1920x1080 · 1136秒",
-      "hits": 2
-    },
     {
       "id": "lxyy",
       "name": "LX解析",
@@ -40,6 +31,15 @@
       "label": "可用",
       "detail": "识别成功 1920x1080 · 1136秒",
       "hits": 1
+    },
+    {
+      "id": "eu",
+      "name": "臻享解析",
+      "api": "https://aibox.eu.org/?url=",
+      "status": "partial",
+      "label": "疑似可用",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
+      "hits": 2
     },
     {
       "id": "789jiexi",
@@ -92,8 +92,8 @@
       "id": "eu",
       "name": "臻享解析",
       "api": "https://aibox.eu.org/?url=",
-      "status": "ok",
-      "detail": "识别成功 1920x1080 · 1136秒"
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
     },
     {
       "id": "lxyy",
@@ -177,7 +177,7 @@
       "name": "jx解析",
       "api": "https://jx.618g.com/?url=",
       "status": "fail",
-      "detail": "net::ERR_CERT_AUTHORITY_INVALID at https://jx.618g.com/?url=https%3A%2F%2Fv.qq.c"
+      "detail": "net::ERR_SSL_PROTOCOL_ERROR at https://jx.618g.com/?url=https%3A%2F%2Fv.qq.com%2"
     },
     {
       "id": "071811",
@@ -191,7 +191,7 @@
       "name": "administratorw解析",
       "api": "https://www.administratorw.com/video.php?url=",
       "status": "ad",
-      "detail": "含广告已剔除：广告域名 pagead2.googlesyndication.com/googleads.g.doubleclick.net/ads.yieldmo.com"
+      "detail": "含广告已剔除：广告域名 pagead2.googlesyndication.com/googleads.g.doubleclick.net/px.ads.linkedin.com"
     },
     {
       "id": "wandhi",
