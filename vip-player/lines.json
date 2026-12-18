@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-18T15:00:27.306Z",
+  "updatedAt": "2026-12-18T23:35:26.127Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
   "totalCollected": 277,
   "lines": [
+    {
+      "id": "eu",
+      "name": "臻享解析",
+      "api": "https://aibox.eu.org/?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1136秒",
+      "hits": 2
+    },
     {
       "id": "lxyy",
       "name": "LX解析",
@@ -33,18 +42,18 @@
       "hits": 1
     },
     {
-      "id": "eu",
-      "name": "臻享解析",
-      "api": "https://aibox.eu.org/?url=",
+      "id": "789jiexi",
+      "name": "789解析",
+      "api": "https://jiexi.789jiexi.com/?url=",
       "status": "partial",
       "label": "疑似可用",
       "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
       "hits": 2
     },
     {
-      "id": "789jiexi",
-      "name": "789解析",
-      "api": "https://jiexi.789jiexi.com/?url=",
+      "id": "jx",
+      "name": "冰豆解析",
+      "api": "https://bd.jx.cn/?url=",
       "status": "partial",
       "label": "疑似可用",
       "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
@@ -92,8 +101,8 @@
       "id": "eu",
       "name": "臻享解析",
       "api": "https://aibox.eu.org/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1136秒"
     },
     {
       "id": "lxyy",
@@ -127,8 +136,8 @@
       "id": "jx",
       "name": "冰豆解析",
       "api": "https://bd.jx.cn/?url=",
-      "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
     },
     {
       "id": "maccms",
