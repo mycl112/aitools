@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:35:26.127Z",
+  "updatedAt": "2026-12-19T07:46:53.548Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
@@ -12,15 +12,6 @@
       "status": "ok",
       "label": "可用",
       "detail": "识别成功 1920x1080 · 1136秒",
-      "hits": 2
-    },
-    {
-      "id": "lxyy",
-      "name": "LX解析",
-      "api": "https://jx.lxyy.club/index.php?url=",
-      "status": "ok",
-      "label": "可用",
-      "detail": "识别成功 · 1119秒",
       "hits": 2
     },
     {
@@ -45,15 +36,6 @@
       "id": "789jiexi",
       "name": "789解析",
       "api": "https://jiexi.789jiexi.com/?url=",
-      "status": "partial",
-      "label": "疑似可用",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
-      "hits": 2
-    },
-    {
-      "id": "jx",
-      "name": "冰豆解析",
-      "api": "https://bd.jx.cn/?url=",
       "status": "partial",
       "label": "疑似可用",
       "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
@@ -108,8 +90,8 @@
       "id": "lxyy",
       "name": "LX解析",
       "api": "https://jx.lxyy.club/index.php?url=",
-      "status": "ok",
-      "detail": "识别成功 · 1119秒"
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "202617",
@@ -136,8 +118,8 @@
       "id": "jx",
       "name": "冰豆解析",
       "api": "https://bd.jx.cn/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "maccms",
@@ -200,7 +182,7 @@
       "name": "administratorw解析",
       "api": "https://www.administratorw.com/video.php?url=",
       "status": "ad",
-      "detail": "含广告已剔除：广告域名 pagead2.googlesyndication.com/googleads.g.doubleclick.net/px.ads.linkedin.com"
+      "detail": "含广告已剔除：广告域名 pagead2.googlesyndication.com/googleads.g.doubleclick.net/ads.yieldmo.com"
     },
     {
       "id": "wandhi",
