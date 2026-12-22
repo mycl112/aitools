@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:46:42.817Z",
+  "updatedAt": "2026-12-22T20:24:01.866Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
@@ -186,7 +186,7 @@
       "name": "jx解析",
       "api": "https://jx.618g.com/?url=",
       "status": "fail",
-      "detail": "net::ERR_SSL_PROTOCOL_ERROR at https://jx.618g.com/?url=https%3A%2F%2Fv.qq.com%2"
+      "detail": "net::ERR_CONNECTION_RESET at https://jx.618g.com/?url=https%3A%2F%2Fv.qq.com%2Fx"
     },
     {
       "id": "071811",
