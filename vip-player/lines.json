@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:43:32.788Z",
+  "updatedAt": "2026-12-23T19:57:28.797Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
@@ -21,15 +21,6 @@
       "status": "ok",
       "label": "可用",
       "detail": "识别成功 · 1119秒",
-      "hits": 2
-    },
-    {
-      "id": "txnp",
-      "name": "TXNP解析",
-      "api": "https://bfq.txnp.cn/player?url=",
-      "status": "ok",
-      "label": "可用",
-      "detail": "识别成功 1920x1080 · 1119秒",
       "hits": 2
     },
     {
@@ -69,21 +60,21 @@
       "hits": 2
     },
     {
+      "id": "pouyun",
+      "name": "pouyun解析",
+      "api": "https://www.pouyun.com/?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1136秒",
+      "hits": 1
+    },
+    {
       "id": "m3u8",
       "name": "jx解析",
       "api": "https://jx.m3u8.tv/jiexi/?url=",
       "status": "ok",
       "label": "可用",
       "detail": "识别成功 1920x1080 · 1119秒",
-      "hits": 1
-    },
-    {
-      "id": "pouyun",
-      "name": "pouyun解析",
-      "api": "https://www.pouyun.com/?url=",
-      "status": "partial",
-      "label": "疑似可用",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
       "hits": 1
     }
   ],
@@ -113,8 +104,8 @@
       "id": "txnp",
       "name": "TXNP解析",
       "api": "https://bfq.txnp.cn/player?url=",
-      "status": "ok",
-      "detail": "识别成功 1920x1080 · 1119秒"
+      "status": "fail",
+      "detail": "net::ERR_HTTP2_PROTOCOL_ERROR at https://bfq.txnp.cn/player?url=https%3A%2F%2Fv."
     },
     {
       "id": "789jiexi",
@@ -191,7 +182,7 @@
       "name": "administratorw解析",
       "api": "https://www.administratorw.com/video.php?url=",
       "status": "ad",
-      "detail": "含广告已剔除：广告域名 pagead2.googlesyndication.com/googleads.g.doubleclick.net/ads.yieldmo.com"
+      "detail": "含广告已剔除：广告域名 pagead2.googlesyndication.com"
     },
     {
       "id": "wandhi",
@@ -274,8 +265,8 @@
       "id": "pouyun",
       "name": "pouyun解析",
       "api": "https://www.pouyun.com/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1136秒"
     },
     {
       "id": "m3u8",
@@ -289,7 +280,7 @@
       "name": "z1解析",
       "api": "https://z1.m1907.top/?jx=",
       "status": "fail",
-      "detail": "Navigation timeout of 12000 ms exceeded"
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "8090",
