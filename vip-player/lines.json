@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-24T08:43:29.927Z",
+  "updatedAt": "2026-12-24T19:58:23.667Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
   "totalCollected": 277,
   "lines": [
+    {
+      "id": "eu",
+      "name": "臻享解析",
+      "api": "https://aibox.eu.org/?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1136秒",
+      "hits": 2
+    },
     {
       "id": "lxyy",
       "name": "LX解析",
@@ -21,24 +30,6 @@
       "status": "ok",
       "label": "可用",
       "detail": "识别成功 1920x1080 · 1119秒",
-      "hits": 2
-    },
-    {
-      "id": "pouyun",
-      "name": "pouyun解析",
-      "api": "https://www.pouyun.com/?url=",
-      "status": "ok",
-      "label": "可用",
-      "detail": "识别成功 1920x1080 · 1136秒",
-      "hits": 1
-    },
-    {
-      "id": "eu",
-      "name": "臻享解析",
-      "api": "https://aibox.eu.org/?url=",
-      "status": "partial",
-      "label": "疑似可用",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
       "hits": 2
     },
     {
@@ -76,6 +67,15 @@
       "label": "疑似可用",
       "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
       "hits": 2
+    },
+    {
+      "id": "m3u8",
+      "name": "jx解析",
+      "api": "https://jx.m3u8.tv/jiexi/?url=",
+      "status": "partial",
+      "label": "疑似可用",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
+      "hits": 1
     }
   ],
   "diagnostics": [
@@ -83,8 +83,8 @@
       "id": "eu",
       "name": "臻享解析",
       "api": "https://aibox.eu.org/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1136秒"
     },
     {
       "id": "lxyy",
@@ -265,15 +265,15 @@
       "id": "pouyun",
       "name": "pouyun解析",
       "api": "https://www.pouyun.com/?url=",
-      "status": "ok",
-      "detail": "识别成功 1920x1080 · 1136秒"
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "m3u8",
       "name": "jx解析",
       "api": "https://jx.m3u8.tv/jiexi/?url=",
-      "status": "ad",
-      "detail": "含广告已剔除：色情/福利"
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
     },
     {
       "id": "m1907",
