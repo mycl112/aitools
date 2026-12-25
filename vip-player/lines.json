@@ -1,28 +1,10 @@
 {
-  "updatedAt": "2026-12-24T19:58:23.667Z",
+  "updatedAt": "2026-12-25T00:06:33.597Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
   "totalCollected": 277,
   "lines": [
-    {
-      "id": "eu",
-      "name": "臻享解析",
-      "api": "https://aibox.eu.org/?url=",
-      "status": "ok",
-      "label": "可用",
-      "detail": "识别成功 1920x1080 · 1136秒",
-      "hits": 2
-    },
-    {
-      "id": "lxyy",
-      "name": "LX解析",
-      "api": "https://jx.lxyy.club/index.php?url=",
-      "status": "ok",
-      "label": "可用",
-      "detail": "识别成功 · 1119秒",
-      "hits": 2
-    },
     {
       "id": "txnp",
       "name": "TXNP解析",
@@ -30,6 +12,15 @@
       "status": "ok",
       "label": "可用",
       "detail": "识别成功 1920x1080 · 1119秒",
+      "hits": 2
+    },
+    {
+      "id": "eu",
+      "name": "臻享解析",
+      "api": "https://aibox.eu.org/?url=",
+      "status": "partial",
+      "label": "疑似可用",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
       "hits": 2
     },
     {
@@ -83,15 +74,15 @@
       "id": "eu",
       "name": "臻享解析",
       "api": "https://aibox.eu.org/?url=",
-      "status": "ok",
-      "detail": "识别成功 1920x1080 · 1136秒"
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
     },
     {
       "id": "lxyy",
       "name": "LX解析",
       "api": "https://jx.lxyy.club/index.php?url=",
-      "status": "ok",
-      "detail": "识别成功 · 1119秒"
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "202617",
