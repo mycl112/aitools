@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-25T00:06:33.597Z",
+  "updatedAt": "2026-12-25T08:56:05.493Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
   "totalCollected": 277,
   "lines": [
+    {
+      "id": "eu",
+      "name": "臻享解析",
+      "api": "https://aibox.eu.org/?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1136秒",
+      "hits": 2
+    },
     {
       "id": "txnp",
       "name": "TXNP解析",
@@ -15,18 +24,9 @@
       "hits": 2
     },
     {
-      "id": "eu",
-      "name": "臻享解析",
-      "api": "https://aibox.eu.org/?url=",
-      "status": "partial",
-      "label": "疑似可用",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
-      "hits": 2
-    },
-    {
-      "id": "789jiexi",
-      "name": "789解析",
-      "api": "https://jiexi.789jiexi.com/?url=",
+      "id": "lxyy",
+      "name": "LX解析",
+      "api": "https://jx.lxyy.club/index.php?url=",
       "status": "partial",
       "label": "疑似可用",
       "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
@@ -74,15 +74,15 @@
       "id": "eu",
       "name": "臻享解析",
       "api": "https://aibox.eu.org/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1136秒"
     },
     {
       "id": "lxyy",
       "name": "LX解析",
       "api": "https://jx.lxyy.club/index.php?url=",
-      "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
     },
     {
       "id": "202617",
@@ -102,8 +102,8 @@
       "id": "789jiexi",
       "name": "789解析",
       "api": "https://jiexi.789jiexi.com/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "jx",
@@ -159,7 +159,7 @@
       "name": "jx解析",
       "api": "https://jx.618g.com/?url=",
       "status": "fail",
-      "detail": "net::ERR_SSL_PROTOCOL_ERROR at https://jx.618g.com/?url=https%3A%2F%2Fv.qq.com%2"
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "071811",
@@ -242,8 +242,8 @@
       "id": "yparse",
       "name": "jx解析",
       "api": "https://jx.yparse.com/index.php?url=",
-      "status": "ad",
-      "detail": "含广告已剔除：广告域名 cdns.nmjsjs.com/ad.nmjsjs.com/jx.nmjsjs.com"
+      "status": "fail",
+      "detail": "Navigation timeout of 12000 ms exceeded"
     },
     {
       "id": "qqwtt",
@@ -257,7 +257,7 @@
       "name": "pouyun解析",
       "api": "https://www.pouyun.com/?url=",
       "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "detail": "Navigation timeout of 12000 ms exceeded"
     },
     {
       "id": "m3u8",
