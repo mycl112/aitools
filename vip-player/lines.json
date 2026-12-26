@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:33:48.876Z",
+  "updatedAt": "2026-12-26T18:48:43.717Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
@@ -15,12 +15,39 @@
       "hits": 2
     },
     {
+      "id": "lxyy",
+      "name": "LX解析",
+      "api": "https://jx.lxyy.club/index.php?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 · 1119秒",
+      "hits": 2
+    },
+    {
       "id": "txnp",
       "name": "TXNP解析",
       "api": "https://bfq.txnp.cn/player?url=",
       "status": "ok",
       "label": "可用",
       "detail": "识别成功 1920x1080 · 1119秒",
+      "hits": 2
+    },
+    {
+      "id": "pouyun",
+      "name": "pouyun解析",
+      "api": "https://www.pouyun.com/?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1136秒",
+      "hits": 1
+    },
+    {
+      "id": "789jiexi",
+      "name": "789解析",
+      "api": "https://jiexi.789jiexi.com/?url=",
+      "status": "partial",
+      "label": "疑似可用",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
       "hits": 2
     },
     {
@@ -72,8 +99,8 @@
       "id": "lxyy",
       "name": "LX解析",
       "api": "https://jx.lxyy.club/index.php?url=",
-      "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "status": "ok",
+      "detail": "识别成功 · 1119秒"
     },
     {
       "id": "202617",
@@ -93,8 +120,8 @@
       "id": "789jiexi",
       "name": "789解析",
       "api": "https://jiexi.789jiexi.com/?url=",
-      "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
     },
     {
       "id": "jx",
@@ -247,8 +274,8 @@
       "id": "pouyun",
       "name": "pouyun解析",
       "api": "https://www.pouyun.com/?url=",
-      "status": "fail",
-      "detail": "Navigation timeout of 12000 ms exceeded"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1136秒"
     },
     {
       "id": "m3u8",
