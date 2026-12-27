@@ -1,18 +1,27 @@
 {
-  "updatedAt": "2026-12-27T08:41:04.432Z",
+  "updatedAt": "2026-12-27T18:52:09.201Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
   "totalCollected": 277,
   "lines": [
     {
-      "id": "pouyun",
-      "name": "pouyun解析",
-      "api": "https://www.pouyun.com/?url=",
+      "id": "lxyy",
+      "name": "LX解析",
+      "api": "https://jx.lxyy.club/index.php?url=",
       "status": "ok",
       "label": "可用",
-      "detail": "识别成功 1920x1080 · 1136秒",
-      "hits": 1
+      "detail": "识别成功 · 1119秒",
+      "hits": 2
+    },
+    {
+      "id": "txnp",
+      "name": "TXNP解析",
+      "api": "https://bfq.txnp.cn/player?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1119秒",
+      "hits": 2
     },
     {
       "id": "eu",
@@ -24,9 +33,9 @@
       "hits": 2
     },
     {
-      "id": "txnp",
-      "name": "TXNP解析",
-      "api": "https://bfq.txnp.cn/player?url=",
+      "id": "789jiexi",
+      "name": "789解析",
+      "api": "https://jiexi.789jiexi.com/?url=",
       "status": "partial",
       "label": "疑似可用",
       "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
@@ -60,6 +69,15 @@
       "hits": 2
     },
     {
+      "id": "pouyun",
+      "name": "pouyun解析",
+      "api": "https://www.pouyun.com/?url=",
+      "status": "partial",
+      "label": "疑似可用",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
+      "hits": 1
+    },
+    {
       "id": "m3u8",
       "name": "jx解析",
       "api": "https://jx.m3u8.tv/jiexi/?url=",
@@ -81,8 +99,8 @@
       "id": "lxyy",
       "name": "LX解析",
       "api": "https://jx.lxyy.club/index.php?url=",
-      "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "status": "ok",
+      "detail": "识别成功 · 1119秒"
     },
     {
       "id": "202617",
@@ -95,15 +113,15 @@
       "id": "txnp",
       "name": "TXNP解析",
       "api": "https://bfq.txnp.cn/player?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1119秒"
     },
     {
       "id": "789jiexi",
       "name": "789解析",
       "api": "https://jiexi.789jiexi.com/?url=",
-      "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
     },
     {
       "id": "jx",
@@ -159,7 +177,7 @@
       "name": "jx解析",
       "api": "https://jx.618g.com/?url=",
       "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "detail": "net::ERR_SSL_PROTOCOL_ERROR at https://jx.618g.com/?url=https%3A%2F%2Fv.qq.com%2"
     },
     {
       "id": "071811",
@@ -256,8 +274,8 @@
       "id": "pouyun",
       "name": "pouyun解析",
       "api": "https://www.pouyun.com/?url=",
-      "status": "ok",
-      "detail": "识别成功 1920x1080 · 1136秒"
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
     },
     {
       "id": "m3u8",
