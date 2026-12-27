@@ -1,19 +1,10 @@
 {
-  "updatedAt": "2026-12-26T23:35:17.283Z",
+  "updatedAt": "2026-12-27T08:41:04.432Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
   "totalCollected": 277,
   "lines": [
-    {
-      "id": "txnp",
-      "name": "TXNP解析",
-      "api": "https://bfq.txnp.cn/player?url=",
-      "status": "ok",
-      "label": "可用",
-      "detail": "识别成功 1920x1080 · 1119秒",
-      "hits": 2
-    },
     {
       "id": "pouyun",
       "name": "pouyun解析",
@@ -33,9 +24,9 @@
       "hits": 2
     },
     {
-      "id": "789jiexi",
-      "name": "789解析",
-      "api": "https://jiexi.789jiexi.com/?url=",
+      "id": "txnp",
+      "name": "TXNP解析",
+      "api": "https://bfq.txnp.cn/player?url=",
       "status": "partial",
       "label": "疑似可用",
       "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
@@ -104,15 +95,15 @@
       "id": "txnp",
       "name": "TXNP解析",
       "api": "https://bfq.txnp.cn/player?url=",
-      "status": "ok",
-      "detail": "识别成功 1920x1080 · 1119秒"
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
     },
     {
       "id": "789jiexi",
       "name": "789解析",
       "api": "https://jiexi.789jiexi.com/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "fail",
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "jx",
@@ -140,7 +131,7 @@
       "name": "vip解析",
       "api": "https://vip.bljiex.com/?v=",
       "status": "fail",
-      "detail": "net::ERR_CONNECTION_CLOSED at https://vip.bljiex.com/?v=https%3A%2F%2Fv.qq.com%2"
+      "detail": "net::ERR_CERT_AUTHORITY_INVALID at https://vip.bljiex.com/?v=https%3A%2F%2Fv.qq."
     },
     {
       "id": "playm3u8",
@@ -168,7 +159,7 @@
       "name": "jx解析",
       "api": "https://jx.618g.com/?url=",
       "status": "fail",
-      "detail": "net::ERR_SSL_PROTOCOL_ERROR at https://jx.618g.com/?url=https%3A%2F%2Fv.qq.com%2"
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "071811",
@@ -182,7 +173,7 @@
       "name": "administratorw解析",
       "api": "https://www.administratorw.com/video.php?url=",
       "status": "ad",
-      "detail": "含广告已剔除：广告域名 pagead2.googlesyndication.com/googleads.g.doubleclick.net/ads.pubmatic.com"
+      "detail": "含广告已剔除：广告域名 pagead2.googlesyndication.com/googleads.g.doubleclick.net/ads.yieldmo.com"
     },
     {
       "id": "wandhi",
