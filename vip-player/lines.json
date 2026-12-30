@@ -1,17 +1,53 @@
 {
-  "updatedAt": "2026-12-29T21:13:10.941Z",
+  "updatedAt": "2026-12-30T09:17:08.100Z",
   "videoUrl": "https://v.qq.com/x/cover/mzc002000tqsinr/y4103rgwuyw.html",
   "runner": "github-actions",
   "sources": 5,
   "totalCollected": 277,
   "lines": [
     {
+      "id": "eu",
+      "name": "臻享解析",
+      "api": "https://aibox.eu.org/?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1136秒",
+      "hits": 2
+    },
+    {
       "id": "txnp",
       "name": "TXNP解析",
       "api": "https://bfq.txnp.cn/player?url=",
-      "status": "partial",
-      "label": "疑似可用",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1119秒",
+      "hits": 2
+    },
+    {
+      "id": "8090g",
+      "name": "8090g解析",
+      "api": "https://www.8090g.cn/?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1119秒",
+      "hits": 2
+    },
+    {
+      "id": "playm3u8",
+      "name": "playm3u8解析",
+      "api": "https://www.playm3u8.cn/jiexi.php?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1119秒",
+      "hits": 2
+    },
+    {
+      "id": "8090g",
+      "name": "8090g解析",
+      "api": "https://www.8090g.cn/jiexi/?url=",
+      "status": "ok",
+      "label": "可用",
+      "detail": "识别成功 1920x1080 · 1119秒",
       "hits": 2
     },
     {
@@ -24,22 +60,13 @@
       "hits": 2
     },
     {
-      "id": "playm3u8",
-      "name": "playm3u8解析",
-      "api": "https://www.playm3u8.cn/jiexi.php?url=",
+      "id": "pouyun",
+      "name": "pouyun解析",
+      "api": "https://www.pouyun.com/?url=",
       "status": "partial",
       "label": "疑似可用",
       "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
-      "hits": 2
-    },
-    {
-      "id": "8090g",
-      "name": "8090g解析",
-      "api": "https://www.8090g.cn/jiexi/?url=",
-      "status": "partial",
-      "label": "疑似可用",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认",
-      "hits": 2
+      "hits": 1
     },
     {
       "id": "m3u8",
@@ -56,8 +83,8 @@
       "id": "eu",
       "name": "臻享解析",
       "api": "https://aibox.eu.org/?url=",
-      "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1136秒"
     },
     {
       "id": "lxyy",
@@ -77,8 +104,8 @@
       "id": "txnp",
       "name": "TXNP解析",
       "api": "https://bfq.txnp.cn/player?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1119秒"
     },
     {
       "id": "789jiexi",
@@ -105,8 +132,8 @@
       "id": "8090g",
       "name": "8090g解析",
       "api": "https://www.8090g.cn/?url=",
-      "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1119秒"
     },
     {
       "id": "bljiex",
@@ -119,15 +146,15 @@
       "id": "playm3u8",
       "name": "playm3u8解析",
       "api": "https://www.playm3u8.cn/jiexi.php?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1119秒"
     },
     {
       "id": "8090g",
       "name": "8090g解析",
       "api": "https://www.8090g.cn/jiexi/?url=",
-      "status": "partial",
-      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
+      "status": "ok",
+      "detail": "识别成功 1920x1080 · 1119秒"
     },
     {
       "id": "mpos",
@@ -141,7 +168,7 @@
       "name": "jx解析",
       "api": "https://jx.618g.com/?url=",
       "status": "fail",
-      "detail": "net::ERR_SSL_PROTOCOL_ERROR at https://jx.618g.com/?url=https%3A%2F%2Fv.qq.com%2"
+      "detail": "未能在页面中找到可播放视频"
     },
     {
       "id": "071811",
@@ -204,7 +231,7 @@
       "name": "17kyun解析",
       "api": "http://17kyun.com/api.php?url=",
       "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "detail": "net::ERR_BLOCKED_BY_CLIENT at http://17kyun.com/api.php?url=https%3A%2F%2Fv.qq.c"
     },
     {
       "id": "okjx",
@@ -238,8 +265,8 @@
       "id": "pouyun",
       "name": "pouyun解析",
       "api": "https://www.pouyun.com/?url=",
-      "status": "fail",
-      "detail": "未能在页面中找到可播放视频"
+      "status": "partial",
+      "detail": "拿到视频元素/流地址但未确认完整播放，请在播放器内确认"
     },
     {
       "id": "m3u8",
